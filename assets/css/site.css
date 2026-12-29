@@ -196,6 +196,13 @@ html[lang="en"] [data-lang="ar"] { display: none !important; }
   object-fit: cover;
   object-position: 50% 42%;
 }
+/* English runs left to right, so the title sits on the left, where the city is
+   in this frame. Mirror the picture in English only, so the city sits under the
+   title in both languages. The frame is a city, not a map, so a mirror changes
+   nothing true about it. */
+html[lang="en"] .hero-img {
+  transform: scaleX(-1);
+}
 .hero::after {
   content: "";
   position: absolute;
